@@ -1,0 +1,10 @@
+pandas
+numpy
+requests
+beautifulsoup4
+spacy
+networkx
+matplotlib
+plotly
+openpyxl
+scipy
